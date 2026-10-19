@@ -4,16 +4,12 @@ node_modules/
 out/
 
 # Environment
-.env
-.env.local
-.env.production
 
 # Build
 dist/
 build/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -43,3 +39,4 @@ fix.md
 backend/storage/kyc-private/
 
 fix.md
+config.bat
